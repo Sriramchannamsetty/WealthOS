@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 9fb9ea12-c69f-43b5-8c1f-8fc9c3193eac
+
+localResources:
+  documents:
+    - ../README.md
